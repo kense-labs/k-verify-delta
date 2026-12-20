@@ -1,7 +1,7 @@
 namespace verify_delta;
 
 import std;
-import .internal.core;
+import .internal.verify_delta_core;
 
 struct DeltaResult {
     ok:            bool = false,
@@ -41,7 +41,7 @@ fn minimize_trace(initial_mask: i64, required_mask: i64, width: i64) -> DeltaRes
         ok:            true,
         rc:            0,
         minimal_mask:  cur,
-        minimal_len:   core::count_bits(cur, width),
+        minimal_len:   verify_delta_core::count_bits(cur, width),
         removed_steps: removed,
     };
 }

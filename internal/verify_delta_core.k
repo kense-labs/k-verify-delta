@@ -1,4 +1,4 @@
-namespace core;
+namespace verify_delta_core;
 
 import std;
 
