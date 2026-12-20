@@ -1,6 +1,6 @@
 # k-verify-delta
 
-K0877 · 失败输入最小化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0877 · 失败输入最小化 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Delta Debugging 失败输入最小化器，从候选动作位掩码中剥离所有非必需步骤，精确收敛至触发故障所需最小核心子集。
 
@@ -11,7 +11,7 @@ Delta Debugging 失败输入最小化器，从候选动作位掩码中剥离所�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import verify_delta;`：
 
 ```sh
-k add kense-labs/k-verify-delta --version "^0.1.0"
+k add kense-labs/k-verify-delta --version "^0.1.1"
 k lock
 k audit
 ```
