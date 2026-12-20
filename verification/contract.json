@@ -1,0 +1,8 @@
+{
+  "scope": "Delta Debugging 失败输入最小化器，从候选动作位掩码中剥离所有非必需步骤，精确收敛至触发故障所需最小核心子集。",
+  "domain": "输入掩码 0..15 与必需故障掩码子集共 32 组最小化收敛校验。",
+  "mutant": [
+    "        if (trial & required_mask) == required_mask {",
+    "        if (trial & required_mask) != 0 {"
+  ]
+}
